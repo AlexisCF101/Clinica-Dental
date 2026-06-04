@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Clinic Dental - Historial Clínico</title>
+    <style>
+        body {
+            margin: 0; padding: 0; font-family: Arial, sans-serif;
+            background-image: url('consultorio.jpg'); background-size: cover; background-position: center; background-attachment: fixed;
+        }
+        .header { background-color: #1a3038; color: white; padding: 20px; text-align: center; }
+        .header img { max-width: 120px; vertical-align: middle; margin-right: 20px; background: white; padding: 5px; border-radius: 5px; }
+        .header h1 { display: inline-block; vertical-align: middle; margin: 0; font-size: 28px; }
+        .nav-bar { background-color: #00a896; text-align: center; padding: 10px 0; }
+        .nav-bar a { color: white; text-decoration: none; padding: 10px 20px; font-weight: bold; display: inline-block; }
+        .nav-bar a:hover { background-color: #1a3038; border-radius: 4px; }
+        
+        .container { max-width: 900px; margin: 40px auto; background-color: rgba(255, 255, 255, 0.95); padding: 30px; border-radius: 8px; }
+        .container h2 { color: #1a3038; border-bottom: 2px solid #00a896; padding-bottom: 10px; margin-top: 0; }
+        
+        .tarjeta {
+            background-color: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-left: 5px solid #00a896;
+            border-radius: 6px;
+            padding: 15px 20px;
+            margin-bottom: 20px;
+        }
+        .tarjeta-titulo { font-size: 16px; font-weight: bold; color: #1a3038; margin-bottom: 8px; }
+        .tarjeta-detalles { font-size: 14px; color: #555555; line-height: 1.5; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <img src="logo.jpg" alt="Logo">
+        <h1>Clinic Dental</h1>
+    </div>
+
+    <div class="nav-bar">
+        <a href="index.html">Inicio</a>
+        <a href="pacientes.html">Pacientes</a>
+        <a href="empleados.html">Empleados</a>
+        <a href="historial.html">Historial Clínico</a>
+        <a href="tratamientos.html">Tratamientos</a>
+        <a href="citas.html">Citas</a>
+        <a href="pagos.html">Pagos</a>
+    </div>
+
+    <div class="container">
+        <h2>Historial Clínico de Consultas</h2>
+        
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Historial: HIS-01 | Paciente: Pac-001</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha:</strong> 2026-02-15 | <strong>Piezas dentales:</strong> Todas<br>
+                <strong>Diagnóstico:</strong> Gingivitis por placa | <strong>Tratamiento realizado:</strong> Trat-01 (Profilaxis)<br>
+                <strong>Notas y Diagnóstico:</strong> encías sangrantes y técnica de cepillamiento
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Historial: HIS-02 | Paciente: Pac-002</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha:</strong> 2026-02-15 | <strong>Piezas dentales:</strong> General<br>
+                <strong>Diagnóstico:</strong> Maloclusión Clase I | <strong>Tratamiento realizado:</strong> Trat-04 (Ortodoncia)<br>
+                <strong>Notas y Diagnóstico:</strong> Colocación de brackets cita en 4 semanas
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Historial: HIS-03 | Paciente: Pac-004</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha:</strong> 2026-02-16 | <strong>Piezas dentales:</strong> 36 (molar inf. izq)<br>
+                <strong>Diagnóstico:</strong> Pulpitis irreversible | <strong>Tratamiento realizado:</strong> Trat-03 (Endodoncia)<br>
+                <strong>Notas y Diagnóstico:</strong> se elimina el dolor agudo, requiere corona
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Historial: HIS-04 | Paciente: Pac-003</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha:</strong> 2026-02-17 | <strong>Piezas dentales:</strong> 11, 21<br>
+                <strong>Diagnóstico:</strong> Caries Grado 1 | <strong>Tratamiento realizado:</strong> Trat-02 (Resina)<br>
+                <strong>Notas y Diagnóstico:</strong> Paciente diabético: se monitorea cicatrización
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Historial: HIS-05 | Paciente: Pac-008</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha:</strong> 2026-02-18 | <strong>Piezas dentales:</strong> 18 (Tercer molar)<br>
+                <strong>Diagnóstico:</strong> Caries profunda | <strong>Tratamiento realizado:</strong> Trat-05 (Exodoncia) realizado<br>
+                <strong>Notas y Pronóstico:</strong> Extracción sin complicaciones.
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Historial: HIS-06 | Paciente: Pac-005</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha:</strong> 2026-02-19 | <strong>Piezas dentales:</strong> 14, 15<br>
+                <strong>Diagnóstico:</strong> Ausencia dental | <strong>Tratamiento realizado:</strong> Trat-06 (Corona)<br>
+                <strong>Notas y Pronóstico:</strong> Toma de impresión para corona (Zirconia)
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Historial: HIS-07 | Paciente: Pac-010</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha:</strong> 2026-02-20 | <strong>Piezas dentales:</strong> 74 (molar infantil)<br>
+                <strong>Diagnóstico:</strong> Caries de infancia | <strong>Tratamiento realizado:</strong> Trat-10 (Pulpotomía) realizado<br>
+                <strong>Notas y Pronóstico:</strong> Paciente pediátrico cooperador, se coloca corona de acero
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Historial: HIS-08 | Paciente: Pac-006</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha:</strong> 2026-02-21 | <strong>Piezas dentales:</strong> Todas<br>
+                <strong>Diagnóstico:</strong> Bruxismo severo | <strong>Tratamiento realizado:</strong> Trat-07 (Guarda) realizado<br>
+                <strong>Notas y Pronóstico:</strong> Entrega de guarda oclusal rígida para uso
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Historial: HIS-09 | Paciente: Pac-004</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha:</strong> 2026-02-21 | <strong>Piezas dentales:</strong> Todas<br>
+                <strong>Diagnóstico:</strong> Salud estable | <strong>Tratamiento realizado:</strong> Trat-08 (Radiografía) realizado<br>
+                <strong>Notas y Pronóstico:</strong> Control Preventivo sin hallazgos patológicos.
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Historial: HIS-10 | Paciente: Pac-009</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha:</strong> 2026-02-22 | <strong>Piezas dentales:</strong> Cuadrante 3 y 4<br>
+                <strong>Diagnóstico:</strong> Periodontitis leve | <strong>Tratamiento realizado:</strong> Trat-09 (Curetaje) realizado<br>
+                <strong>Notas y Pronóstico:</strong> Raspado y alisado radicular.
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

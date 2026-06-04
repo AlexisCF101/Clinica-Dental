@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Clinic Dental - Pagos y Facturación</title>
+    <style>
+        body {
+            margin: 0; padding: 0; font-family: Arial, sans-serif;
+            background-image: url('consultorio.jpg'); background-size: cover; background-position: center; background-attachment: fixed;
+        }
+        .header { background-color: #1a3038; color: white; padding: 20px; text-align: center; }
+        .header img { max-width: 120px; vertical-align: middle; margin-right: 20px; background: white; padding: 5px; border-radius: 5px; }
+        .header h1 { display: inline-block; vertical-align: middle; margin: 0; font-size: 28px; }
+        .nav-bar { background-color: #00a896; text-align: center; padding: 10px 0; }
+        .nav-bar a { color: white; text-decoration: none; padding: 10px 20px; font-weight: bold; display: inline-block; }
+        .nav-bar a:hover { background-color: #1a3038; border-radius: 4px; }
+        
+        .container { max-width: 900px; margin: 40px auto; background-color: rgba(255, 255, 255, 0.95); padding: 30px; border-radius: 8px; }
+        .container h2 { color: #1a3038; border-bottom: 2px solid #00a896; padding-bottom: 10px; margin-top: 0; }
+        
+        .tarjeta {
+            background-color: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-left: 5px solid #00a896;
+            border-radius: 6px;
+            padding: 15px 20px;
+            margin-bottom: 20px;
+        }
+        .tarjeta-titulo { font-size: 16px; font-weight: bold; color: #1a3038; margin-bottom: 8px; }
+        .tarjeta-detalles { font-size: 14px; color: #555555; line-height: 1.5; }
+        .alerta-saldo { color: #c62828; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <img src="logo.jpg" alt="Logo">
+        <h1>Clinic Dental</h1>
+    </div>
+
+    <div class="nav-bar">
+        <a href="index.html">Inicio</a>
+        <a href="pacientes.html">Pacientes</a>
+        <a href="empleados.html">Empleados</a>
+        <a href="historial.html">Historial Clínico</a>
+        <a href="tratamientos.html">Tratamientos</a>
+        <a href="citas.html">Citas</a>
+        <a href="pagos.html">Pagos</a>
+    </div>
+
+    <div class="container">
+        <h2>Registro de Pagos y Facturación</h2>
+        
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Pago: Pag-201 | Paciente: Pac-001</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha Pago:</strong> 2026-02-15 | <strong>Concepto:</strong> Evaluación preliminar<br>
+                <strong>Monto total:</strong> $60.00 | <strong>Método de pago:</strong> Efectivo<br>
+                <strong>Estado de factura:</strong> No requerida | <strong>Saldo pendiente:</strong> $0.00
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Pago: Pag-202 | Paciente: Pac-002</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha Pago:</strong> 2026-02-16 | <strong>Concepto:</strong> Inicial Ortodoncia<br>
+                <strong>Monto total:</strong> $450.00 | <strong>Método de pago:</strong> Tarjeta de crédito<br>
+                <strong>Estado factura:</strong> Facturada (F207) | <strong>Saldo pendiente:</strong> $0.00
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Pago: Pag-203 | Paciente: PAC-003</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha Pago:</strong> 2026-02-17 | <strong>Concepto:</strong> Endodoncia (corona)<br>
+                <strong>Monto total:</strong> $280.00 | <strong>Método de pago:</strong> Transferencia<br>
+                <strong>Estado factura:</strong> Pendiente | <span class="alerta-saldo">Saldo pendiente: $70.00</span>
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Pago: Pag-204 | Paciente: PAC-003</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha Pago:</strong> 2026-02-17 | <strong>Concepto:</strong> Resinas estéticas<br>
+                <strong>Monto total:</strong> $140.00 | <strong>Método de pago:</strong> Tarjeta débito<br>
+                <strong>Estado de factura:</strong> Facturada F-208 | <strong>Saldo pendiente:</strong> $0.00
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Pago: Pag-205 | Paciente: PAC-008</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha Pago:</strong> 2026-02-18 | <strong>Concepto:</strong> Exodoncia simple<br>
+                <strong>Monto total:</strong> $110.00 | <strong>Método de pago:</strong> Efectivo<br>
+                <strong>Estado de factura:</strong> No requerida | <strong>Saldo pendiente:</strong> $0.00
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Pago: Pag-206 | Paciente: Pac-005</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha Pago:</strong> 2026-02-19 | <strong>Concepto:</strong> Anticipo corona Zirc<br>
+                <strong>Monto total:</strong> $500.00 | <strong>Método de pago:</strong> Tarjeta crédito<br>
+                <strong>Estado de factura:</strong> En proceso | <span class="alerta-saldo">Saldo pendiente: $50.00</span>
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Pago: Pag-207 | Paciente: PAC-010</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha Pago:</strong> 2026-02-20 | <strong>Concepto:</strong> Pulpotomía infantil<br>
+                <strong>Monto total:</strong> $150.00 | <strong>Método de pago:</strong> Transferencia<br>
+                <strong>Estado de factura:</strong> Facturada F-301 | <strong>Saldo pendiente:</strong> $0.00
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Pago: Pag-208 | Paciente: PAC-006</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha Pago:</strong> 2026-02-21 | <strong>Concepto:</strong> Guarda oclusal<br>
+                <strong>Monto total:</strong> $180.00 | <strong>Método de pago:</strong> Efectivo<br>
+                <strong>Estado de factura:</strong> No requerida | <strong>Saldo pendiente:</strong> $0.00
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Pago: Pag-209 | Paciente: PAC-004</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha Pago:</strong> 2026-02-21 | <strong>Concepto:</strong> Radiografía digital<br>
+                <strong>Monto total:</strong> $25.00 | <strong>Método de pago:</strong> Tarjeta crédito<br>
+                <strong>Estado de factura:</strong> No requerida | <strong>Saldo pendiente:</strong> $0.00
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Pago: Pag-210 | Paciente: PAC-009</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha Pago:</strong> 2026-02-22 | <strong>Concepto:</strong> Curetaje periodontal<br>
+                <strong>Monto total:</strong> $120.00 | <strong>Método de pago:</strong> Efectivo<br>
+                <strong>Estado factura:</strong> Pendiente | <strong>Saldo pendiente:</strong> $0.00
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

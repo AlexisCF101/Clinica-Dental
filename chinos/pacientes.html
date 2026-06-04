@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Clinic Dental - Pacientes</title>
+    <style>
+        body {
+            margin: 0; padding: 0; font-family: Arial, sans-serif;
+            background-image: url('consultorio.jpg'); background-size: cover; background-position: center; background-attachment: fixed;
+        }
+        .header { background-color: #1a3038; color: white; padding: 20px; text-align: center; }
+        .header img { max-width: 120px; vertical-align: middle; margin-right: 20px; background: white; padding: 5px; border-radius: 5px; }
+        .header h1 { display: inline-block; vertical-align: middle; margin: 0; font-size: 28px; }
+        .nav-bar { background-color: #00a896; text-align: center; padding: 10px 0; }
+        .nav-bar a { color: white; text-decoration: none; padding: 10px 20px; font-weight: bold; display: inline-block; }
+        .nav-bar a:hover { background-color: #1a3038; border-radius: 4px; }
+        
+        /* Contenedor e Historial de Expedientes */
+        .container { max-width: 900px; margin: 40px auto; background-color: rgba(255, 255, 255, 0.95); padding: 30px; border-radius: 8px; }
+        .container h2 { color: #1a3038; border-bottom: 2px solid #00a896; padding-bottom: 10px; margin-top: 0; }
+        
+        /* Diseño Tipo Tarjeta solicitado */
+        .tarjeta {
+            background-color: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-left: 5px solid #00a896; /* Borde verde lateral */
+            border-radius: 6px;
+            padding: 15px 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+        .tarjeta-titulo { font-size: 18px; font-weight: bold; color: #1a3038; margin-bottom: 8px; }
+        .tarjeta-detalles { font-size: 14px; color: #555555; line-height: 1.5; }
+        .badge { background-color: #ffdde0; color: #c62828; padding: 2px 6px; border-radius: 4px; font-size: 12px; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <img src="logo.jpg" alt="Logo">
+        <h1>Clinic Dental</h1>
+    </div>
+
+    <div class="nav-bar">
+        <a href="index.html">Inicio</a>
+        <a href="pacientes.html">Pacientes</a>
+        <a href="empleados.html">Empleados</a>
+        <a href="historial.html">Historial Clínico</a>
+        <a href="tratamientos.html">Tratamientos</a>
+        <a href="citas.html">Citas</a>
+        <a href="pagos.html">Pagos</a>
+    </div>
+
+    <div class="container">
+        <h2>Expedientes de Pacientes</h2>
+        
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Paciente: Carlos Mendoza Ruiz (Pac-001)</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha Nac:</strong> 12/05/1985 | <strong>Género:</strong> M | <strong>Teléfono:</strong> 555-0102<br>
+                <strong>Correo:</strong> CMendoza@gmail.com | <strong>Dirección:</strong> Av. Reforma 123<br>
+                <strong>Antecedentes médicos:</strong> <span class="badge">Alergia a penicilina</span><br>
+                <strong>Contacto de emergencia:</strong> Ana Ruiz (555-9988)
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Paciente: Elena Rodríguez (Pac-002)</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha Nac:</strong> 22/08/1992 | <strong>Género:</strong> F | <strong>Teléfono:</strong> 555-3048<br>
+                <strong>Correo:</strong> elena@gmail.com | <strong>Dirección:</strong> Pino Suárez 45<br>
+                <strong>Antecedentes médicos:</strong> <span class="badge">Alergia al látex</span><br>
+                <strong>Contacto de emergencia:</strong> Luis_rod (555-9988)
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Paciente: Roberto Gómez (Pac-003)</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha Nac:</strong> 30/01/1978 | <strong>Género:</strong> M | <strong>Teléfono:</strong> 555-1488<br>
+                <strong>Correo:</strong> robertogomez@gmail.com | <strong>Dirección:</strong> Calle Olivas 789<br>
+                <strong>Antecedentes médicos:</strong> Diabetes<br>
+                <strong>Contacto de emergencia:</strong> (555-1122)
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Paciente: Lucía Fernández Oro (Pac-004)</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha Nac:</strong> 15/11/2000 | <strong>Género:</strong> F | <strong>Teléfono:</strong> 555-1011<br>
+                <strong>Correo:</strong> Lucia.Fer@gmail.com | <strong>Dirección:</strong> Insurgentes Sur 2010<br>
+                <strong>Antecedentes médicos:</strong> Ninguno<br>
+                <strong>Contacto de emergencia:</strong> Pedro Fer (555-4333)
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Paciente: Miguel Ruiz Esparza (Pac-005)</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha Nac:</strong> 05/03/1965 | <strong>Género:</strong> M | <strong>Teléfono:</strong> 555-2023<br>
+                <strong>Correo:</strong> mruiz@gmail.com | <strong>Dirección:</strong> Libertad 56 col. Obrera<br>
+                <strong>Antecedentes médicos:</strong> Problemas cardíacos<br>
+                <strong>Contacto de emergencia:</strong> Sofía Ruiz (555-8899)
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Paciente: Sofía Martínez Val (Pac-006)</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha Nac:</strong> 19/07/1995 | <strong>Género:</strong> F | <strong>Teléfono:</strong> 555-8401<br>
+                <strong>Correo:</strong> Sofia.mtz@gmail.com | <strong>Dirección:</strong> 5 mayo #12<br>
+                <strong>Antecedentes médicos:</strong> Hipotiroidismo<br>
+                <strong>Contacto de emergencia:</strong> Jorge mtz (555-8899)
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Paciente: Valeria Ortega Paz (Pac-007)</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha Nac:</strong> 28/02/1988 | <strong>Género:</strong> M | <strong>Teléfono:</strong> 555-7686<br>
+                <strong>Correo:</strong> v.ortegap@gmail.com | <strong>Dirección:</strong> Av. Las Américas 1100<br>
+                <strong>Antecedentes médicos:</strong> <span class="badge">Alergia a sulfas</span><br>
+                <strong>Contacto de emergencia:</strong> Elena Paz (555-5566)
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Paciente: Alejandro Villa Nueva (Pac-008)</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha Nac:</strong> 10/01/1991 | <strong>Género:</strong> M | <strong>Teléfono:</strong> 555-2158<br>
+                <strong>Correo:</strong> Alex.villa@gmail.com | <strong>Dirección:</strong> Rinconada del sol<br>
+                <strong>Antecedentes médicos:</strong> Fumador<br>
+                <strong>Contacto de emergencia:</strong> Laura Villa (555-2211)
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Paciente: Mónica Salazar (Pac-009)</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha Nac:</strong> 03/06/1981 | <strong>Género:</strong> F | <strong>Teléfono:</strong> 555-1078<br>
+                <strong>Correo:</strong> Moni.sal@gmail.com | <strong>Dirección:</strong> Los Parajes #4<br>
+                <strong>Antecedentes médicos:</strong> Embarazo<br>
+                <strong>Contacto de emergencia:</strong> David Gil (555-6677)
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">Paciente: Xavier Peña Nieto (Pac-010)</div>
+            <div class="tarjeta-detalles">
+                <strong>Fecha Nac:</strong> 21/02/1970 | <strong>Género:</strong> M | <strong>Teléfono:</strong> 555-4481<br>
+                <strong>Correo:</strong> JPeña@gmail.com | <strong>Dirección:</strong> Calle Victoria 88<br>
+                <strong>Antecedentes médicos:</strong> Ninguno<br>
+                <strong>Contacto de emergencia:</strong> Carmen Peña (555-0122)
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Clinic Dental - Tratamientos</title>
+    <style>
+        body {
+            margin: 0; padding: 0; font-family: Arial, sans-serif;
+            background-image: url('consultorio.jpg'); background-size: cover; background-position: center; background-attachment: fixed;
+        }
+        .header { background-color: #1a3038; color: white; padding: 20px; text-align: center; }
+        .header img { max-width: 120px; vertical-align: middle; margin-right: 20px; background: white; padding: 5px; border-radius: 5px; }
+        .header h1 { display: inline-block; vertical-align: middle; margin: 0; font-size: 28px; }
+        .nav-bar { background-color: #00a896; text-align: center; padding: 10px 0; }
+        .nav-bar a { color: white; text-decoration: none; padding: 10px 20px; font-weight: bold; display: inline-block; }
+        .nav-bar a:hover { background-color: #1a3038; border-radius: 4px; }
+        
+        .container { max-width: 900px; margin: 40px auto; background-color: rgba(255, 255, 255, 0.95); padding: 30px; border-radius: 8px; }
+        .container h2 { color: #1a3038; border-bottom: 2px solid #00a896; padding-bottom: 10px; margin-top: 0; }
+        
+        .tarjeta {
+            background-color: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-left: 5px solid #1a3038;
+            border-radius: 6px;
+            padding: 15px 20px;
+            margin-bottom: 20px;
+        }
+        .tarjeta-titulo { font-size: 18px; font-weight: bold; color: #00a896; margin-bottom: 8px; }
+        .tarjeta-detalles { font-size: 14px; color: #555555; line-height: 1.5; }
+        .precio { color: #00a896; font-weight: bold; font-size: 16px; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <img src="logo.jpg" alt="Logo">
+        <h1>Clinic Dental</h1>
+    </div>
+
+    <div class="nav-bar">
+        <a href="index.html">Inicio</a>
+        <a href="pacientes.html">Pacientes</a>
+        <a href="empleados.html">Empleados</a>
+        <a href="historial.html">Historial Clínico</a>
+        <a href="tratamientos.html">Tratamientos</a>
+        <a href="citas.html">Citas</a>
+        <a href="pagos.html">Pagos</a>
+    </div>
+
+    <div class="container">
+        <h2>Catálogo de Servicios y Tratamientos</h2>
+        
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">TRAT-01: Profilaxis ultrasónica</div>
+            <div class="tarjeta-detalles">
+                <strong>Categoría:</strong> Preventiva | <strong>Duración Est:</strong> 45 min | <span class="precio">Costo: $60</span><br>
+                <strong>Descripción técnica:</strong> Limpieza y pulido<br>
+                <strong>Material / Equipo:</strong> Pasta profiláctica y cavitron
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">TRAT-02: Resina estética</div>
+            <div class="tarjeta-detalles">
+                <strong>Categoría:</strong> Restauradora | <strong>Duración Est:</strong> 60 min | <span class="precio">Costo: $95</span><br>
+                <strong>Descripción técnica:</strong> Eliminación de caries y restauración<br>
+                <strong>Material / Equipo:</strong> Resina fotocurable, lámpara alta densidad
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">TRAT-03: Endodoncia unirradicular</div>
+            <div class="tarjeta-detalles">
+                <strong>Categoría:</strong> Especialidad | <strong>Duración Est:</strong> 90 min | <span class="precio">Costo: $280</span><br>
+                <strong>Descripción técnica:</strong> Tratamiento de conductos (raíz)<br>
+                <strong>Material / Equipo:</strong> Limas rotatorias y gutapercha
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">TRAT-04: Exodoncia simple</div>
+            <div class="tarjeta-detalles">
+                <strong>Categoría:</strong> Cirugía | <strong>Duración Est:</strong> 45 min | <span class="precio">Costo: $110</span><br>
+                <strong>Descripción técnica:</strong> Extracción dental no quirúrgica<br>
+                <strong>Material / Equipo:</strong> Fórceps y elevadores varios
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">TRAT-05: Blanqueamiento dental</div>
+            <div class="tarjeta-detalles">
+                <strong>Categoría:</strong> Estética | <strong>Duración Est:</strong> 60 min | <span class="precio">Costo: $250</span><br>
+                <strong>Descripción técnica:</strong> Aclaramiento dental en consultorio<br>
+                <strong>Material / Equipo:</strong> Peróxido de hidrógeno al 35%
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">TRAT-06: Corona de Zirconia</div>
+            <div class="tarjeta-detalles">
+                <strong>Categoría:</strong> Prótesis | <strong>Duración Est:</strong> 2 sesiones | <span class="precio">Costo: $550</span><br>
+                <strong>Descripción técnica:</strong> Rehabilitación fija libre de metal<br>
+                <strong>Material / Equipo:</strong> Zirconia fresada (CAD/CAM)
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">TRAT-07: Guarda oclusal</div>
+            <div class="tarjeta-detalles">
+                <strong>Categoría:</strong> Preventiva | <strong>Duración Est:</strong> 15 min | <span class="precio">Costo: $180</span><br>
+                <strong>Descripción técnica:</strong> Férula rígida para bruxismo<br>
+                <strong>Material / Equipo:</strong> Acrílico termocurado
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">TRAT-08: Radiografía periapical</div>
+            <div class="tarjeta-detalles">
+                <strong>Categoría:</strong> Diagnóstico | <strong>Duración Est:</strong> 10 min | <span class="precio">Costo: $25</span><br>
+                <strong>Descripción técnica:</strong> Toma placa pequeña digital<br>
+                <strong>Material / Equipo:</strong> Sensores digitales, rayos X
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">TRAT-09: Ortodoncia (pago mensual)</div>
+            <div class="tarjeta-detalles">
+                <strong>Categoría:</strong> Ortodoncia | <strong>Duración Est:</strong> 120 min | <span class="precio">Costo: $450</span><br>
+                <strong>Descripción técnica:</strong> Colocación de brackets<br>
+                <strong>Material / Equipo:</strong> Brackets MBT y arcos NiTi
+            </div>
+        </div>
+
+        <div class="tarjeta">
+            <div class="tarjeta-titulo">TRAT-10: Pulpotomía</div>
+            <div class="tarjeta-detalles">
+                <strong>Categoría:</strong> Pediatría | <strong>Duración Est:</strong> 45 min | <span class="precio">Costo: $150</span><br>
+                <strong>Descripción técnica:</strong> Tratamiento de nervio<br>
+                <strong>Material / Equipo:</strong> Formocresol / Ionómero
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
